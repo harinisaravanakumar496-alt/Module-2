@@ -18,10 +18,10 @@ f = lambda a, b: a + b
 print("Sum:", f(x, y))
 ```
 ## Output
-``
+
 Enter the first number: 12
 Enter the second number: 8
 Sum: 20
-```
+
 ## Result
 successfully verified
