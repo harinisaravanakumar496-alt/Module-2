@@ -11,6 +11,7 @@ To write a Python program that defines a function which accepts two values and r
 5. Call the `result` function with the user-provided values.
 
 ## 🧾 Program
+```
 def result(a, b):
     m = a % b
     print("Modulo of", a, "and", b, "is:", m)
@@ -19,13 +20,16 @@ def result(a, b):
 x = int(input("Enter the first number: "))
 y = int(input("Enter the second number: "))
 result(x, y)
+```
 
 Add code Here
 
 ## Output
+```
 Enter the first number: 17
 Enter the second number: 5
 Modulo of 17 and 5 is: 2
+```
 
 ## Result
 succesfully solved
